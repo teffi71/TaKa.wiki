@@ -11,7 +11,6 @@
 **Mitmachen**
 - [Karten schreiben](Karten-schreiben)
 - [Entwicklung](Entwicklung)
-- [App Store](App-Store)
 - [Lizenz](Lizenz)
 
 **Links**

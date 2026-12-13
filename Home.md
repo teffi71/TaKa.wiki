@@ -17,7 +17,6 @@
 
 - [Karten schreiben](Karten-schreiben) – Kartenformat und Regeln für Inhalte
 - [Entwicklung](Entwicklung) – Aufbau des Projekts, Tests, CI
-- [App Store](App-Store) – wie eine neue Version veröffentlicht wird
 - [Lizenz](Lizenz)
 
 ## Auf einen Blick
